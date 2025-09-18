@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Microsoft",
+    "location": "Hyderabad",
+    "salaryBand": {
+      "base": 2500000
+    },
+    "hiringCriteria": {
+      "skills": [
+        "DSA",
+        "System Design"
+      ]
+    },
+    "headcount": 15000,
+    "benefits": [
+      "Health Insurance",
+      "Paid Leave"
+    ]
+  },
+  {
+    "name": "Google",
+    "location": "Bengaluru",
+    "salaryBand": {
+      "base": 3000000
+    },
+    "hiringCriteria": {
+      "skills": [
+        "Dsa",
+        "Machine Learning"
+      ]
+    },
+    "headcount": 19000,
+    "benefits": [
+      "Health Insurance",
+      "Stock Options"
+    ]
+  }
+]
